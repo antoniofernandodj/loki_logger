@@ -40,7 +40,7 @@ if mode == 'console':
         level=LogLevel.DEBUG,
         handlers=[ConsoleHandler(formatter=JSONFormatter(indent=None))],
         default_labels={"app": "my-service", "env": "dev"},
-        default_extra={"version": "1.0.0"},
+        default_extra={"version": "1.0.4"},
     )
 
 else:
@@ -54,7 +54,7 @@ else:
             )
         ],
         default_labels={"app": "my-service", "env": "dev"},
-        default_extra={"version": "1.0.0"},
+        default_extra={"version": "1.0.4"},
     )
 
 root = get_logger()

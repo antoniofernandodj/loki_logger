@@ -18,7 +18,7 @@ from .handlers import (
     ConsoleHandler,
 )
 from .logger import Logger, get_logger, configure
-from .middleware import LoggingMiddleware
+from .middleware import ASGILoggingMiddleware, WSGILoggingMiddleware
 from .context import LogContext, bind_context, clear_context, get_context
 
 __all__ = [
@@ -36,12 +36,13 @@ __all__ = [
     "Logger",
     "get_logger",
     "configure",
-    "LoggingMiddleware",
+    "ASGILoggingMiddleware",
+    "WSGILoggingMiddleware",
     "LogContext",
     "bind_context",
     "clear_context",
     "get_context",
 ]
 
-__version__ = "1.0.0"
+__version__ = "1.0.4"
 __author__ = "loki_logger"
