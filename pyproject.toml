@@ -1,0 +1,12 @@
+[project]
+name = "xOgYwlT-loki-logger"
+version = "1.0.3"
+description = "A python loggin library for Grafana Loki"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+
+[project.optional-dependencies]
+async = ["aiohttp>=3.9"]
+dev   = ["pytest", "pytest-asyncio"]
